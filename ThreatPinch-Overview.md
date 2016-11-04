@@ -11,7 +11,7 @@ We've taken great care to ensure the speed and performance of the plugin, using 
 
 By default ThreatPinch has IPv4, MD5, SHA2 and CVE pre-defined by regex already, however you are free to add any indicator on your own by defining a custom "LookupType", be careful with defining regex's of your own though since it will be run on every element on every webpage. FQDN and URL are in the works, feel free to request a regex for any other indicator of interest in the issues section of this GitHub. My hopes are that we can create a community around customizing this plugin.
 
-## Fully Customizable 
+## Use Your Own Data
 ThreatPinch has been designed to be fully customizable, anything the plugin currently does, you can add, change, remove or control it. The plugins options page gives you the power to customize ThreatPinch the way you want it.  The data sources wizard is not fully functional yet, however the developer section will let you modify any of the configuration items that are stored in JSON objects. Beware of modifying any of the values, we aren't doing data validation checks yet and its likely easy to mess up your configuration accidentally. Before making any changes I would recommend backing up your current configs by cutting and pasting the JSON schemas to a file. If you do mess up the configuration, there is a button in the developer section to reset ThreatPinch to its webstore default settings.
 
 ## JSON Schemas and Vocabulary
