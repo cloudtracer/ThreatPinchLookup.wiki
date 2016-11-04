@@ -1,0 +1,4 @@
+# Sharing is caring
+Share your common product integrations for ThreatPinch by submitting an issue to this GitHub repo. Lets not force people to re-invent the wheel. The ThreatPinch schema's were designed with the hopes that the community would create schema definitions for commonly used products and share those integrations with the wider community. We've spent a fair bit of time working with the free resources we use on a regular basis, but we'll never have time to create lookup requests for all the products out there, there are just too many these days!
+
+Submit any integrations you come up with in this GitHub repo and it will be shared in this wiki until the plugin section for our plugin is ready for prime time. Plugins within plugins...
