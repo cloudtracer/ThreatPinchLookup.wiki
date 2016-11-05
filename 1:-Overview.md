@@ -31,7 +31,7 @@ If you are a CouchDB expert reach out to me on twitter @ThreatPich I'd love to p
 ### Lookup Types
 In ThreatPinch, "Lookup Types" are how we define which indicators will be wrapped with tooltips. Below are the options available for each LookupType:
 
-* **regex**: A javascript defined string regex for the indicator. Since its a string regex, be sure to properly escape the proper control characters. 
+* **regex**: A javascript defined string regex for the indicator. Since its a quoted regex, be sure to properly escape the required control characters. 
 * **enabled**: Toggle the indicator on / off, good if you are testing new lookup types.
 * **height**: The height of the tooltip for this lookup type.
 * **width**: The width of the tooltip for this lookup type.
