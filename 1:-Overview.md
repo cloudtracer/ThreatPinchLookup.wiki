@@ -2,7 +2,13 @@
 
 ThreatPinch was designed to enable information security professionals quick reference checks for commonly looked up indicators without having to leave the comfort of their current webpage. Be it, IPv4 addresses, MD5/SHA2 hashes, these indicators are usually copied and pasted into other tools or web dashboards, at best other Threat related plugins allow you to highlight the indicator, right click and open a new page which is still a time consuming process and usually requires a fair bit of back and forth between windows.  
 
-ThreatPinch creates on hover  tooltips, which are configurable in size, length of time needed to trigger the tooltip, length the tooltip should live for, the ability to drag and drop the tooltip, complete control on the information provided in the tooltip, and the ability to add indicators and icons for the lookup information displayed. Its a mouthful. Oh, and you can quickly copy the information inside the tooltip with the copy button which is good for web pages that have right clicking functionality disabled.
+Threat Pinch does the following:
+* Creates on hover tooltip over any defined indicator expressed through a regex.
+* Allows configuration of size, draggability, length of time needed to trigger and length of time the tooltip lasts.
+* Complete control over the information provided in the tooltip.
+* Ability to add indicators and icons for the lookup information displayed.
+* A quick copy button button for the information displayed.
+* Sophisticated filtering through allow/deny lists. 
 
 ## How Does ThreatPinch Work?
 ThreatPinch works by injecting a Chrome Extension Content Script into every webpage you visit and monitoring for DOM Mutations that contain the indicators then wraps those indicators with a tooltip. If the idea of the plugin running on every website you visit is uncomfortable for you, or perhaps there are pages that ThreatPinch has negative interactions for, ThreatPinch has you covered, we have a number of filtering features which allow you to deny/allow certain sites, IP ranges and more. Visit the filtering section for more details. 
