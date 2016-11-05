@@ -46,7 +46,7 @@ In ThreatPinch, "Lookup Types" are how we define which indicators will be wrappe
 name: A unique name for the indicator, always provide a unique name for the indicator! You have been warned.
 
 ### Request Groups
-ThreatPinch "Request Groups" allow you to configure higher level control settings for groups of "Request Lookups".  Straight from the webstore ThreatPinch comes with two request groups, "INTERNET" which has all the online Request Lookups bound to it, and LOCALNET which doesn't have any Lookup Requests bound to it. This is where you can define any internal REST resources or asset databases. If you have multiple environments, you can setup separate request groups for PROD/UAT/DEV or whatever if there are separate lookup resources for different environments.
+ThreatPinch "Request Groups" allow you to configure higher level control settings for groups of "Request Lookups".  Straight from the webstore ThreatPinch comes with two request groups, "INTERNET" which has all the online Request Lookups bound to it, and "LOCALNET" which doesn't have any Lookup Requests bound to it. This is where you can define any internal REST resources or asset databases. If you have multiple environments, you can setup separate request groups for PROD/UAT/DEV or whatever if there are separate lookup resources for different environments. For more details see the Filtering Options page.
 
 * **name**: A unique name for the Request Group.
 * **cidrAllowList**: A list of IP ranges using CIDR notation that are allowed to be queried by any of the request look ups that belong to this group. Allow lists are taken into account before deny lists. 
